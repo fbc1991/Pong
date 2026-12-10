@@ -1,0 +1,8 @@
+[package]
+name = "rustegor"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+egor = { version = "0.12.0", feature = "hot_reload" }
+fastrand = "2.5.0"
